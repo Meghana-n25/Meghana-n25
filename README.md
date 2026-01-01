@@ -1,16 +1,20 @@
-## Hi there 👋
 
-<!--
-**Meghana-n25/Meghana-n25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there 👋 I'm Meghana
 
-Here are some ideas to get you started:
+## 🚀 About Me
+Role: Junior Security Testing Engineer
+Focus Areas: Web Application Security | API Security
+Passionate About: Penetration Testing, Secure Development
+Currently Learning: OWASP Top 10, API Security Best Practices
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tools & Technologies
+Burp Suite | OWASP ZAP | Postman | Nmap
+Git & GitHub | Basic Scripting
+
+---
+
+## 🌐 Connect With Me
+n.meghana2025@gmail.com
+
